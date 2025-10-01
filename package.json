@@ -1,0 +1,19 @@
+{
+  "name": "wxt-shared-equity",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt dev",
+    "build": "wxt build",
+    "zip": "wxt zip"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^5.4.20",
+    "wxt": "^0.20.11"
+  },
+  "dependencies": {
+    "@wxt-dev/storage": "^1.2.0"
+  }
+}
