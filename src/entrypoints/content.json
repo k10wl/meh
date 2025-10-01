@@ -1,6 +1,0 @@
-{
-  "matches": [
-    "https://gamesfortraders.com/trading-simulator/*"
-  ],
-  "runAt": "document_idle"
-}

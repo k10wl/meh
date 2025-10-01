@@ -2,6 +2,8 @@ import { browser } from "wxt/browser";
 import { defineContentScript } from "wxt/utils/define-content-script";
 
 export default defineContentScript({
+	matches: ["https://gamesfortraders.com/trading-simulator/*"],
+	runAt: "document_idle",
 	main() {
 	if (typeof location === "undefined") return;
 	const url = location.href;
